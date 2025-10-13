@@ -47,6 +47,7 @@ You need a **Google Gemini API Key** to run this application. You can obtain one
 3.  **Install Dependencies:**
     ```bash
     pip install -r requirements.txt
+    pip install streamlit
     ```
     (Note: You will need to create a `requirements.txt` file with `streamlit`, `requests`, and any other libraries you used).
 
@@ -54,16 +55,16 @@ You need a **Google Gemini API Key** to run this application. You can obtain one
     Set your Gemini API key as an environment variable.
     * **On Windows:**
         ```bash
-        set GEMINI_API_KEY=your_api_key_here
+        set GEMINI_API_KEY=AIzaSyBX_zTRvsqkZOp6xx069_Pz0ngmQ97_frQ
         ```
     * **On macOS/Linux:**
         ```bash
-        export GEMINI_API_KEY=your_api_key_here
+        export GEMINI_API_KEY=AIzaSyBX_zTRvsqkZOp6xx069_Pz0ngmQ97_frQ
         ```
 
 5.  **Run the Application:**
     ```bash
-    streamlit run sb_single_final.py
+    python -m streamlit run studybuddy5.py
     ```
 
 The application will launch in your default web browser.
