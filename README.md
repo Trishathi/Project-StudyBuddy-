@@ -55,11 +55,11 @@ You need a **Google Gemini API Key** to run this application. You can obtain one
     Set your Gemini API key as an environment variable.
     * **On Windows:**
         ```bash
-        set GEMINI_API_KEY=AIzaSyBX_zTRvsqkZOp6xx069_Pz0ngmQ97_frQ
+        set GEMINI_API_KEY=[YOUR_API_KEY]
         ```
     * **On macOS/Linux:**
         ```bash
-        export GEMINI_API_KEY=AIzaSyBX_zTRvsqkZOp6xx069_Pz0ngmQ97_frQ
+        export GEMINI_API_KEY=[YOUR_API_KEY]
         ```
 
 5.  **Run the Application:**
